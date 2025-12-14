@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Job Portal - Frontend</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h2>JobPortal</h2>
+    <input type="text" id="searchInput" placeholder="Search jobs..." />
+  </header>
+
+  <main>
+    <!-- Recruiter Add Job Form -->
+    <section class="recruiter-section">
+      <h3>Post a Job (Recruiter)</h3>
+      <form id="jobForm">
+        <input type="text" id="jobTitle" placeholder="Job Title" required />
+        <input type="text" id="companyName" placeholder="Company" required />
+        <input type="text" id="location" placeholder="Location" required />
+        <input type="text" id="experience" placeholder="Experience" required />
+        <button type="submit">Add Job</button>
+      </form>
+    </section>
+
+    <!-- Job Listing -->
+    <section class="job-list" id="jobList"></section>
+
+    <!-- Applied Jobs -->
+    <section class="applied-section">
+      <h3>Applied Jobs</h3>
+      <div id="appliedJobs"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
